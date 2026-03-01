@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family= Playfair +Display:wght@500 & display=swap');
+@import url('https://fonts.googleapis.com/css2? family= Playfair+Display:wght@500 & family= Roboto+Mono:wght@200 & display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+
+    background: linear-gradient(to right, #993333 0%, #ff9966 100%);
+    font-family: 'Playfair Display', serif;
+    
+}   
+
+
+/*----- cabeçalho ----*/
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 0px;
+    border-bottom: 0.5px solid #ff9966;
+}
+
+
+.menu {
+    display: inline-block;
+    
+}
+
+.menu a{
+    text-decoration: none;
+    color:  rgb(252, 252, 252);
+}
+
+.menu a:hover{
+    background-color: rgba(134, 31, 31, 0.150);
+}
+
+.botao_picape{
+    background-color:  rgba(134, 31, 31, 0.200);
+}
+
+/*texto principal*/
+main{
+    display:flex;
+    flex-direction: column;
+    margin: 10px 10px;
+    padding: 10px 15px ;
+    font-family: 'Roboto Mono', monoespaçado;
+}
+
+main p{
+    margin-top: 20px;
+    margin-left: 7%;
+    margin-right: 10%;
+    font-size: 110%;
+}
+
+
+.subtitulos{
+    margin-left: 7%;
+}
+
+h2{
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+
+/*--Rodapé--*/
+footer{
+    border-top: 0.6px solid #ff9966;
+}
+
+footer p{
+    color: aliceblue;
+    font-family: 'Dancing Script', cursive;
+}
+
+.logo-rodape{
+    width: 20vh;
+}
